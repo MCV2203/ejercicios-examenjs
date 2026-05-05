@@ -1,0 +1,50 @@
+body {
+  margin: 100px;
+}
+
+select {
+  width: 100px;
+}
+
+.padre {
+  display: flex;
+}
+
+.ropa {
+  margin: 5px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sele {
+  margin: 5px;
+  display: flex;
+  flex-direction: column;
+}
+
+.ropa1 {
+  height: 100px;
+}
+
+.ropa2 {
+  height: 100px;
+}
+
+.ropa3 {
+  height: 100px;
+}
+
+.gorro {
+  height: 100px;
+  border: 1px solid black;
+}
+
+.camiseta {
+  height: 100px;
+  border: 1px solid black;
+}
+
+.pantalon {
+  height: 100px;
+  border: 1px solid black;
+}

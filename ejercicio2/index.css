@@ -1,0 +1,28 @@
+.columna {
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+  margin: 100px;
+}
+
+.name {
+  margin: 5px;
+  height: 20px;
+}
+
+.psw {
+  margin: 5px;
+  height: 20px;
+}
+
+.btn {
+  margin: 5px;
+  height: 20px;
+}
+
+.contenedor {
+  border: 1px solid black;
+  width: 500px;
+  height: auto;
+  margin: 100px;
+}
